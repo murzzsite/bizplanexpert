@@ -1,0 +1,41 @@
+{
+  "siteName": "BizPlan Expert",
+  "siteUrl": "https://murzzsite.github.io/bizplanexpert",
+  "lang": "ru",
+  "repo": "murzzsite/bizplanexpert",
+  "ref": "VMHVJFUWV4",
+  "workerUrl": "https://lead-relay.leestygpt.workers.dev",
+  "blogTitle": "Блог",
+  "blogDescription": "Статьи о бизнес-планах, финансовых моделях и финансовом планировании для запускающих и растущих компаний",
+  "homeTitle": "Полезные статьи",
+  "author": {
+    "name": "Владимир Дядин",
+    "jobTitle": "Финансовый аналитик",
+    "type": "Person"
+  },
+  "ctaTitle": "Нужен расчёт под вашу задачу?",
+  "ctaText": "Оставьте заявку: Владимир Дядин бесплатно, за 30 минут, разберёт ваш бизнес-план и подскажет, какой документ нужен.",
+  "ctaButton": "Записаться на бесплатный аудит",
+  "ctaUrl": "/#form",
+  "disclaimer": "Материал носит информационный характер и не является индивидуальной финансовой или инвестиционной рекомендацией.",
+  "telegramNotify": false,
+  "cadenceDays": 7,
+  "homeLatest": 3,
+  "staticPages": [
+    "/",
+    "/presentation.html",
+    "/privacy.html"
+  ],
+  "indexNowKey": "30d12020d97f5dacec6706a377e2fed2",
+  "previewSecret": "3f77de29ec118389",
+  "theme": {
+    "bg": "var(--bg)",
+    "surface": "var(--bg2)",
+    "ink": "var(--navy)",
+    "text": "var(--text)",
+    "soft": "var(--text-muted)",
+    "line": "var(--border)",
+    "accent": "var(--teal)",
+    "accent-soft": "var(--teal-light)"
+  }
+}

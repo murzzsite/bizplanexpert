@@ -54,6 +54,11 @@
     // honeypot anti-bot
     if (payload._gotcha) return;
 
+    if (!payload.agree) {
+      alert('Подтвердите согласие на обработку персональных данных');
+      return;
+    }
+
     if (!payload.name || (!payload.phone && !payload.contact)) {
       alert('Заполните имя и контактные данные');
       return;
@@ -69,7 +74,7 @@
         body: JSON.stringify(payload),
       });
       if (!resp.ok) throw new Error('HTTP ' + resp.status);
-      btn.textContent = 'Заявка отправлена ✓';
+      btn.textContent = 'Заявка отправлена';
       form.reset();
     } catch (err) {
       console.error(err);
@@ -78,6 +83,13 @@
       setTimeout(() => { btn.textContent = orig; btn.disabled = false; }, 3000);
     }
   });
+
+  // Cookie / data notice
+  const cookie = document.getElementById('cookie');
+  try {
+    if (cookie && !localStorage.getItem('bpe_notice')) cookie.hidden = false;
+    document.getElementById('cookieOk')?.addEventListener('click', () => { localStorage.setItem('bpe_notice', '1'); cookie.hidden = true; });
+  } catch (e) { if (cookie) cookie.hidden = true; }
 
   // Smooth scroll
   document.querySelectorAll('a[href^="#"]').forEach(a => {

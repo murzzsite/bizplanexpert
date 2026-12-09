@@ -1,0 +1,5 @@
+User-agent: *
+Allow: /
+Disallow: /bizplanexpert/blog/preview/
+
+Sitemap: https://murzzsite.github.io/bizplanexpert/sitemap.xml
